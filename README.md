@@ -259,3 +259,13 @@ Have questions or suggestions? Feel free to:
 ---
 
 **Happy coding! 🎉**
+
+## Built at HackDay Butwal
+
+CodeMentor was built at HackDay Butwal in January 2026. It won **2nd Prize**.
+
+- [CodeMentor on Butwal Hacks](https://app.butwalhacks.com/projects/d812d66f-125d-45ce-a082-89e14001990f)
+- [Team page](https://app.butwalhacks.com/teams/f3525640-746c-421c-aeff-25f116eadb21)
+- [CodeMentor on Devpost](https://devpost.com/software/codementor-0iqdh8)
+- [HackDay Butwal](https://www.butwalhacks.com/events/hackday-butwal), the event
+- [Butwal Hacks](https://www.butwalhacks.com), the student community that ran it
